@@ -5,6 +5,7 @@ class paradoxpdfInfo
     {
         return array( 'Name' => "ParadoxPDF",
                       'Version' => "2.2",
+                      'Official status' => "Approved",
                       'Copyright' => "Copyright (C) 2009 Mohamed Karnichi www.tricinty.com",
                       'License' => "GNU General Public License v2.0"
                      );

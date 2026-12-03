@@ -16,3 +16,5 @@ The original idea for using 'Flying Saucer' to generate pdf contents was publish
 Support
 -------
 [projects.ez.no/paradoxpdf](http://projects.ez.no/paradoxpdf)
+
+**Official status:** Officially Approved for Exponential 6.
